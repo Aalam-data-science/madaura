@@ -1,0 +1,6 @@
+{
+  "name": "MedOura",
+  "description": "AI-Driven Healthcare Ecosystem & Project SentinelAI Global Outbreak Early-Warning System with Real-Time Intelligence, Explainable AI Risk Dashboards, Smart Triage, Rx Decoder, and Emergency SOS.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
